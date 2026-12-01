@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Del contenido al cliente](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Del contenido al cliente](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
 
 ## QuêÂ© es
 
@@ -10,17 +10,17 @@ Esta pêÂ¡gina reêÂºne cinco piezas que ya existen por separado en ARCK
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-PêÂ¡gina completa (quêÂ© hace cada pieza + paso a paso): **https://linnoff88-dev.github.io/
+PêÂ¡gina completa (quêÂ© hace cada pieza + paso a paso): **https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
 
 ## Las 5 piezas
 
 | # | Pieza | QuêÂ© hace | GuêÂ­a |
 |---|---|---|---|
-| 1 | ê°Å¸âÂ¡ radar-pautas | Lee ~20 sitios de noticias sobre IA y devuelve los 6 temas mêÂ¡s relevantes del dêÂ­a, con el enlace verificado | [guêÂ­a](https://linnoff88-dev.github.io/ |
-| 2 | ê°Å¸âË muse-canais | Encuentra los videos recientes de tus canales de YouTube que superan 2êâ su rendimiento habitual y propone 8 ideas | [guêÂ­a](https://linnoff88-dev.github.io/ |
-| 3 | ê°Å¸âÂ¼ê¯Â¸Â carrossel-ARCKHê | Skill de Claude Code: portada, diapositivas, êÂ«comenta PALABRAêÂ» y 3 stories en el tamaêÂ±o correcto | [guêÂ­a](https://linnoff88-dev.github.io/ |
-| 4 | ê°Å¸âÂ¬ lead-comenta | PêÂ¡gina del material gratuito para quienes comentan + textos de respuesta listos | [guêÂ­a](https://linnoff88-dev.github.io/ |
-| 5 | ê°Å¸Â§Â¹ Curso | Delega el trabajo pesado a un agente: 8 clases, por chat o por terminal | [curso](https://linnoff88-dev.github.io/ |
+| 1 | ê°Å¸âÂ¡ radar-pautas | Lee ~20 sitios de noticias sobre IA y devuelve los 6 temas mêÂ¡s relevantes del dêÂ­a, con el enlace verificado | [guêÂ­a](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/ |
+| 2 | ê°Å¸âË muse-canais | Encuentra los videos recientes de tus canales de YouTube que superan 2êâ su rendimiento habitual y propone 8 ideas | [guêÂ­a](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/ |
+| 3 | ê°Å¸âÂ¼ê¯Â¸Â carrossel-ARCKHê | Skill de Claude Code: portada, diapositivas, êÂ«comenta PALABRAêÂ» y 3 stories en el tamaêÂ±o correcto | [guêÂ­a](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/ |
+| 4 | ê°Å¸âÂ¬ lead-comenta | PêÂ¡gina del material gratuito para quienes comentan + textos de respuesta listos | [guêÂ­a](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/ |
+| 5 | ê°Å¸Â§Â¹ Curso | Delega el trabajo pesado a un agente: 8 clases, por chat o por terminal | [curso](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/ |
 
 ## El proceso, de principio a fin
 
