@@ -38,4 +38,4 @@ This repository contains only the page. Each toolâ€™s code is in its own re
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
