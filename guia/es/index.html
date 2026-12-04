@@ -1,26 +1,25 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>conteudo-ao-cliente ê¢â¬â del contenido al cliente, sin ahogarte</title>
+<title>conteudo-ao-cliente — del contenido al cliente, sin ahogarte</title>
 <meta name="description" content="Cuatro herramientas gratuitas y un curso: radar de temas, ideas a partir de tus canales, carrusel listo, material para quienes comentan y un agente en tu rutina.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" 
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" 
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" 
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/conteudo-ao-cliente/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/conteudo-ao-cliente/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/conteudo-ao-cliente/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -40,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -51,7 +50,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +84,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -105,22 +104,22 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â­</span> conteudo-ao-cliente</a>
+  <a class="brand" href="#top"><span class="emoji">🧭</span> conteudo-ao-cliente</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
-    <a class="sec" href="#oque">QuêÂ© es</a>
-    <a class="sec" href="#fluxo">CêÂ³mo funciona</a>
+    <a class="sec" href="#oque">Qué es</a>
+    <a class="sec" href="#fluxo">Cómo funciona</a>
     <a class="sec" href="#pecas">Las 5 piezas</a>
-    <a class="sec" href="#guia">GuêÂ­a de uso</a>
-    <a class="sec" href="#roadmap">Por dêÂ³nde empezar</a>
+    <a class="sec" href="#guia">Guía de uso</a>
+    <a class="sec" href="#roadmap">Por dónde empezar</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-conteudo-ao-cliente" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/conteudo-ao-cliente" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -128,87 +127,87 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">Kit êÂ· 4 herramientas + 1 curso</span>
+      <span class="chip">Kit · 4 herramientas + 1 curso</span>
       <h1>Del contenido al <span class="amb">cliente</span>, sin ahogarte</h1>
-      <p class="lead">Descubre quêÂ© publicar hoy, repite lo que ya funcionêÂ³, crea la publicaciêÂ³n en minutos y entrega el material a quienes comentan. Un agente se encarga del resto de la rutina.</p>
+      <p class="lead">Descubre qué publicar hoy, repite lo que ya funcionó, crea la publicación en minutos y entrega el material a quienes comentan. Un agente se encarga del resto de la rutina.</p>
       <div class="cta">
         <a class="btn" href="#pecas">Ver las 5 piezas</a>
-        <a class="btn ghost" href="#guia">Empezar la guêÂ­a</a>
+        <a class="btn ghost" href="#guia">Empezar la guía</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="Banner Del contenido al cliente: radar de temas, ideas que funcionan, carrusel listo, comenta y recibe, agente en tu rutina"></figure>
+    <figure><img src="../assets/banner-es.jpg" alt="Banner Del contenido al cliente: radar de temas, ideas que funcionan, carrusel listo, comenta y recibe, agente en tu rutina"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>Esta pêÂ¡gina reêÂºne cinco piezas que ya existen por separado en ARCKHÉ (el club gratuito de IA en ARCKHÉ AI) y muestra cêÂ³mo encajan. Son cuatro herramientas gratuitas que funcionan en la terminal de tu computadora con ayuda de Claude Code (un asistente de IA que trabaja allêÂ­), y un curso breve. Sirven para quienes crean contenido (por su cuenta o en una empresa pequeêÂ±a) y se pierden entre elegir el tema, producir, publicar y responder. Cada pieza se ocupa de una etapa: encontrar el tema del dêÂ­a, ver quêÂ© ya funcionêÂ³ en tus canales, armar el carrusel, entregar el material a quienes comentan y pasar el resto de la rutina a un agente. Cada pieza tiene su guêÂ­a y funciona por separado. Puedes usar una sola o las cinco juntas.</p>
-  <div class="card" style="margin-top:20px;border-color:var(--amb)"><h3>ê¢Å¡Â ê¯Â¸Â Antes de instalar: vienen configuradas para ARCKHÉ</h3><p>Las cuatro herramientas son las que ARCKHÉ usa a diario y funcionan tal como estêÂ¡n aquêÂ­. El radar solo incluye temas de inteligencia artificial. Los textos generados (titulares, ideas, guêÂ­as y respuestas) salen en portuguêÂ©s; algunos usan la voz de quienes enseêÂ±an IA. El carrusel viene con la marca, los colores y la portada de ARCKHÉ, y la pêÂ¡gina de lead-comenta lleva el nombre ARCKHÉ en el têÂ­tulo y en el pie de pêÂ¡gina. Cambiar el nombre, el @ y los hashtags es fêÂ¡cil (en el <code>PERFIL.md</code> del carrusel). Para cambiar los colores, el idioma y lo demêÂ¡s hay que editar los archivos; Claude Code puede ayudarte. Si creas contenido de IA en portuguêÂ©s, puedes usarlas tal como estêÂ¡n. En el carrusel, la diapositiva final sugiere un enlace de ARCKHÉ AI como material gratuito (cêÂ¡mbialo por el tuyo), y la portada lleva la ARCKHÉê AI; no le pidas que "publique", porque su publicaciêÂ³n automêÂ¡tica usa la cuenta de ARCKHÉ.</p></div>
+  <p>Esta página reúne cinco piezas que ya existen por separado en ARCKHÉ AI (el club gratuito de IA en linnoff88-dev.github.io/arckhe-conteudo-ao-cliente) y muestra cómo encajan. Son cuatro herramientas gratuitas que funcionan en la terminal de tu computadora con ayuda de Claude Code (un asistente de IA que trabaja allí), y un curso breve. Sirven para quienes crean contenido (por su cuenta o en una empresa pequeña) y se pierden entre elegir el tema, producir, publicar y responder. Cada pieza se ocupa de una etapa: encontrar el tema del día, ver qué ya funcionó en tus canales, armar el carrusel, entregar el material a quienes comentan y pasar el resto de la rutina a un agente. Cada pieza tiene su guía y funciona por separado. Puedes usar una sola o las cinco juntas.</p>
+  <div class="card" style="margin-top:20px;border-color:var(--amb)"><h3>⚠️ Antes de instalar: vienen configuradas para ARCKHÉ AI</h3><p>Las cuatro herramientas son las que ARCKHÉ AI usa a diario y funcionan tal como están aquí. El radar solo incluye temas de inteligencia artificial. Los textos generados (titulares, ideas, guías y respuestas) salen en portugués; algunos usan la voz de quienes enseñan IA. El carrusel viene con la marca, los colores y la portada de ARCKHÉ AI, y la página de lead-comenta lleva el nombre ARCKHÉ AI en el título y en el pie de página. Cambiar el nombre, el @ y los hashtags es fácil (en el <code>PERFIL.md</code> del carrusel). Para cambiar los colores, el idioma y lo demás hay que editar los archivos; Claude Code puede ayudarte. Si creas contenido de IA en portugués, puedes usarlas tal como están. En el carrusel, la diapositiva final sugiere un enlace de linnoff88-dev.github.io/arckhe-conteudo-ao-cliente como material gratuito (cámbialo por el tuyo), y la portada lleva la marca ARCKHÉ AI.CLUB; no le pidas que "publique", porque su publicación automática usa la cuenta de ARCKHÉ AI.</p></div>
 </div></section>
 
 <section id="oque"><div class="wrap">
-  <span class="chip">QuêÂ© es</span>
+  <span class="chip">Qué es</span>
   <h2>Un camino, cinco piezas</h2>
-  <p class="sub">El problema no es la falta de ideas. Es tener que decidir todo desde cero cada dêÂ­a. AquêÂ­ cada decisiêÂ³n tediosa se convierte en un comando.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Las cinco piezas y el plan de 30 dêÂ­as del curso: radar de temas, ideas que funcionan, carrusel listo, comenta y recibe, agente en tu rutina" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">El problema no es la falta de ideas. Es tener que decidir todo desde cero cada día. Aquí cada decisión tediosa se convierte en un comando.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las cinco piezas y el plan de 30 días del curso: radar de temas, ideas que funcionan, carrusel listo, comenta y recibe, agente en tu rutina" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸Â§Â­ Una etapa por pieza</h3><p>Tema, idea, publicaciêÂ³n, contacto y rutina. Cada herramienta hace una sola cosa y entrega un resultado que puedes revisar.</p></div>
-    <div class="card"><h3>ê°Å¸âÂ¸ Sin API de pago</h3><p>Las herramientas leen fuentes pêÂºblicas (sitios de noticias y el feed pêÂºblico de YouTube) y usan Claude Code o Codex con tu suscripciêÂ³n.</p></div>
-    <div class="card"><h3>ê¢Åâ¹ TêÂº apruebas primero</h3><p>La automatizaciêÂ³n prepara el tema, las ideas, las diapositivas y las respuestas. No se publica ni se envêÂ­a nada por sêÂ­ solo; têÂº revisas y decides quêÂ© sale.</p></div>
+    <div class="card"><h3>🧭 Una etapa por pieza</h3><p>Tema, idea, publicación, contacto y rutina. Cada herramienta hace una sola cosa y entrega un resultado que puedes revisar.</p></div>
+    <div class="card"><h3>💸 Sin API de pago</h3><p>Las herramientas leen fuentes públicas (sitios de noticias y el feed público de YouTube) y usan Claude Code o Codex con tu suscripción.</p></div>
+    <div class="card"><h3>✋ Tú apruebas primero</h3><p>La automatización prepara el tema, las ideas, las diapositivas y las respuestas. No se publica ni se envía nada por sí solo; tú revisas y decides qué sale.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
-  <span class="chip">CêÂ³mo funciona</span>
-  <h2>El orden del dêÂ­a de quien publica</h2>
+  <span class="chip">Cómo funciona</span>
+  <h2>El orden del día de quien publica</h2>
   <p class="sub">Las piezas siguen el orden natural del trabajo. El resultado de una se convierte en la entrada de la siguiente, pero ninguna depende de otra para funcionar.</p>
   <div class="flow">
-    <span>ê°Å¸âÂ¡ Lo que estêÂ¡ en tendencia hoy</span><span class="arr">ê¢â â</span>
-    <span>ê°Å¸âË Lo que ya me funcionêÂ³</span><span class="arr">ê¢â â</span>
-    <span>ê°Å¸âÂ¼ê¯Â¸Â La publicaciêÂ³n lista</span><span class="arr">ê¢â â</span>
-    <span>ê°Å¸âÂ¬ Quienes comentan reciben el material</span><span class="arr">ê¢â â</span>
-    <span>ê°Å¸Â§Â¹ La rutina con un agente</span>
+    <span>📡 Lo que está en tendencia hoy</span><span class="arr">→</span>
+    <span>📈 Lo que ya me funcionó</span><span class="arr">→</span>
+    <span>🖼️ La publicación lista</span><span class="arr">→</span>
+    <span>💬 Quienes comentan reciben el material</span><span class="arr">→</span>
+    <span>🧹 La rutina con un agente</span>
   </div>
 </div></section>
 
 <section id="pecas"><div class="wrap">
   <span class="chip">Las 5 piezas</span>
-  <h2>QuêÂ© hace cada una</h2>
-  <p class="sub">Entra en la guêÂ­a de cada pieza para instalarla y usarla. Todas las guêÂ­as estêÂ¡n en portuguêÂ©s, inglêÂ©s y espaêÂ±ol.</p>
+  <h2>Qué hace cada una</h2>
+  <p class="sub">Entra en la guía de cada pieza para instalarla y usarla. Todas las guías están en portugués, inglés y español.</p>
   <div class="grid g2">
-    <div class="card"><span class="num">1</span><h3>ê°Å¸âÂ¡ radar-pautas</h3>
-      <p>Lee cerca de 20 fuentes de noticias sobre IA (blogs de empresas, prensa, Hacker News y Reddit) y los proyectos que mêÂ¡s estrellas ganaron en GitHub durante la semana. Agrupa las noticias repetidas, les asigna una puntuaciêÂ³n, comprueba que el enlace funcione y muestra los 6 temas mêÂ¡s destacados de las êÂºltimas 24 horas. Si se lo pides, sugiere un titular, un gancho y un formato en portuguêÂ©s.</p>
-      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3. Claude Code es opcional (solo para los titulares, que salen en portuguêÂ©s). La fuente "Tendencias de GitHub" se incluye solo si tienes <code>gh</code> instalado e iniciaste sesiêÂ³n; sin êÂ©l, el radar sigue usando los sitios web.</p>
-      <p style="margin-top:.9em"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" target="_blank" rel="noopener">GuêÂ­a</a> <a class="btn ghost" href="https://github.com/linnoff88-dev/radar-pautas" target="_blank" rel="noopener">GitHub</a></p></div>
-    <div class="card"><span class="num">2</span><h3>ê°Å¸âË muse-canais</h3>
-      <p>Revisa tus canales de YouTube y muestra quêÂ© videos recientes estêÂ¡n rindiendo muy por encima de lo habitual en cada canal. Calcula cuêÂ¡ntas vistas por hora obtiene cada video y las compara con las del video têÂ­pico del mismo canal. Los que superan el doble se convierten en "ganadores" y, si se lo pides, en 8 ideas nuevas de video.</p>
-      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3. Las ideas usan Claude Code con tu suscripciêÂ³n. No usa la API de YouTube.</p>
-      <p style="margin-top:.9em"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" target="_blank" rel="noopener">GuêÂ­a</a> <a class="btn ghost" href="https://github.com/linnoff88-dev/muse-canais" target="_blank" rel="noopener">GitHub</a></p></div>
-    <div class="card"><span class="num">3</span><h3>ê°Å¸âÂ¼ê¯Â¸Â carrossel-ARCKHÉ</h3>
-      <p>Skill para Claude Code que crea carruseles para Instagram y TikTok (las mismas imêÂ¡genes sirven para Facebook). TêÂº das el tema y recibes la portada, de 5 a 10 diapositivas con una idea cada una, la diapositiva final con "comenta PALABRA" y 3 stories, en el tamaêÂ±o correcto. Antes de mostrarlos, comprueba si algêÂºn texto quedêÂ³ cortado o demasiado pequeêÂ±o.</p>
-      <p style="margin-top:.7em"><strong>Necesitas:</strong> Linux o Mac (en Windows, mediante WSL, el Linux que funciona dentro de Windows), Node.js 18 o posterior, Python 3 con Pillow, Chromium y Claude Code. Para crear la portada con arte, necesitas Codex con la sesiêÂ³n iniciada en tu cuenta de ChatGPT. El archivo <code>PERFIL.md</code> viene con la marca de ARCKHÉ (nombre, @, cierre y hashtags) y textos en portuguêÂ©s: cêÂ¡mbialos por los tuyos antes del primer carrusel.</p>
-      <p style="margin-top:.9em"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" target="_blank" rel="noopener">GuêÂ­a</a> <a class="btn ghost" href="https://github.com/linnoff88-dev/carrossel-ARCKHÉ" target="_blank" rel="noopener">GitHub</a></p></div>
-    <div class="card"><span class="num">4</span><h3>ê°Å¸âÂ¬ lead-comenta</h3>
-      <p>Crea la pêÂ¡gina del "material gratis" que prometes cuando dices "comenta PALABRA y te lo envêÂ­o". TêÂº das la palabra, el tema y una fuente (una pêÂ¡gina o un texto). Escribe una guêÂ­a breve de 4 a 7 pasos usando solo lo que dice la fuente, genera la pêÂ¡gina y prepara los textos para responder el comentario, el mensaje directo y la story.</p>
-      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3, Claude Code, <code>gh</code> y una cuenta de GitHub. La pêÂ¡gina queda en lêÂ­nea gratis con GitHub Pages en tu cuenta. La guêÂ­a y las respuestas salen en portuguêÂ©s, y la pêÂ¡gina generada lleva la firma de ARCKHÉ AI en el pie de pêÂ¡gina, que la herramienta todavêÂ­a no permite cambiar.</p>
-      <p style="margin-top:.9em"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" target="_blank" rel="noopener">GuêÂ­a</a> <a class="btn ghost" href="https://github.com/linnoff88-dev/lead-comenta" target="_blank" rel="noopener">GitHub</a></p></div>
-    <div class="card" style="grid-column:1/-1"><span class="num">5</span><h3>ê°Å¸Â§Â¹ Curso: Delega el trabajo tedioso a un agente</h3>
-      <p>Informe semanal, nuevo contacto, factura, nuevo cliente: tareas que llevan horas y no requieren genialidad. En 8 clases de unos 15 minutos (alrededor de 2 horas en total) encontrarêÂ¡s la primera tarea que puedes delegar, escribirêÂ¡s la ficha del agente, revisarêÂ¡s el borrador antes de que se envêÂ­e cualquier cosa, elegirêÂ¡s el modelo adecuado para cada tarea y terminarêÂ¡s con un plan de 30 dêÂ­as.</p>
+    <div class="card"><span class="num">1</span><h3>📡 radar-pautas</h3>
+      <p>Lee cerca de 20 fuentes de noticias sobre IA (blogs de empresas, prensa, Hacker News y Reddit) y los proyectos que más estrellas ganaron en GitHub durante la semana. Agrupa las noticias repetidas, les asigna una puntuación, comprueba que el enlace funcione y muestra los 6 temas más destacados de las últimas 24 horas. Si se lo pides, sugiere un titular, un gancho y un formato en portugués.</p>
+      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3. Claude Code es opcional (solo para los titulares, que salen en portugués). La fuente "Tendencias de GitHub" se incluye solo si tienes <code>gh</code> instalado e iniciaste sesión; sin él, el radar sigue usando los sitios web.</p>
+      <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/radar-pautas/guia/es/" target="_blank" rel="noopener">Guía</a> <a class="btn ghost" href="https://github.com/inematds/radar-pautas" target="_blank" rel="noopener">GitHub</a></p></div>
+    <div class="card"><span class="num">2</span><h3>📈 muse-canais</h3>
+      <p>Revisa tus canales de YouTube y muestra qué videos recientes están rindiendo muy por encima de lo habitual en cada canal. Calcula cuántas vistas por hora obtiene cada video y las compara con las del video típico del mismo canal. Los que superan el doble se convierten en "ganadores" y, si se lo pides, en 8 ideas nuevas de video.</p>
+      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3. Las ideas usan Claude Code con tu suscripción. No usa la API de YouTube.</p>
+      <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/muse-canais/guia/es/" target="_blank" rel="noopener">Guía</a> <a class="btn ghost" href="https://github.com/inematds/muse-canais" target="_blank" rel="noopener">GitHub</a></p></div>
+    <div class="card"><span class="num">3</span><h3>🖼️ carrossel-inema</h3>
+      <p>Skill para Claude Code que crea carruseles para Instagram y TikTok (las mismas imágenes sirven para Facebook). Tú das el tema y recibes la portada, de 5 a 10 diapositivas con una idea cada una, la diapositiva final con "comenta PALABRA" y 3 stories, en el tamaño correcto. Antes de mostrarlos, comprueba si algún texto quedó cortado o demasiado pequeño.</p>
+      <p style="margin-top:.7em"><strong>Necesitas:</strong> Linux o Mac (en Windows, mediante WSL, el Linux que funciona dentro de Windows), Node.js 18 o posterior, Python 3 con Pillow, Chromium y Claude Code. Para crear la portada con arte, necesitas Codex con la sesión iniciada en tu cuenta de ChatGPT. El archivo <code>PERFIL.md</code> viene con la marca de ARCKHÉ AI (nombre, @, cierre y hashtags) y textos en portugués: cámbialos por los tuyos antes del primer carrusel.</p>
+      <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/carrossel-inema/guia/es/" target="_blank" rel="noopener">Guía</a> <a class="btn ghost" href="https://github.com/inematds/carrossel-inema" target="_blank" rel="noopener">GitHub</a></p></div>
+    <div class="card"><span class="num">4</span><h3>💬 lead-comenta</h3>
+      <p>Crea la página del "material gratis" que prometes cuando dices "comenta PALABRA y te lo envío". Tú das la palabra, el tema y una fuente (una página o un texto). Escribe una guía breve de 4 a 7 pasos usando solo lo que dice la fuente, genera la página y prepara los textos para responder el comentario, el mensaje directo y la story.</p>
+      <p style="margin-top:.7em"><strong>Necesitas:</strong> Python 3, Claude Code, <code>gh</code> y una cuenta de GitHub. La página queda en línea gratis con GitHub Pages en tu cuenta. La guía y las respuestas salen en portugués, y la página generada lleva la firma de ARCKHÉ AI.CLUB en el pie de página, que la herramienta todavía no permite cambiar.</p>
+      <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/lead-comenta/guia/es/" target="_blank" rel="noopener">Guía</a> <a class="btn ghost" href="https://github.com/inematds/lead-comenta" target="_blank" rel="noopener">GitHub</a></p></div>
+    <div class="card" style="grid-column:1/-1"><span class="num">5</span><h3>🧹 Curso: Delega el trabajo tedioso a un agente</h3>
+      <p>Informe semanal, nuevo contacto, factura, nuevo cliente: tareas que llevan horas y no requieren genialidad. En 8 clases de unos 15 minutos (alrededor de 2 horas en total) encontrarás la primera tarea que puedes delegar, escribirás la ficha del agente, revisarás el borrador antes de que se envíe cualquier cosa, elegirás el modelo adecuado para cada tarea y terminarás con un plan de 30 días.</p>
       <p style="margin-top:.7em"><strong>Necesitas:</strong> solo leer y practicar. Los ejercicios funcionan en el chat (ChatGPT, Claude o Gemini) o en la terminal, sin API de pago.</p>
-      <p style="margin-top:.9em"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/" target="_blank" rel="noopener">Abrir el curso</a></p></div>
+      <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/trabalho-chato-ao-agente-v72/es/" target="_blank" rel="noopener">Abrir el curso</a></p></div>
   </div>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Requisitos</span>
-  <h2>QuêÂ© necesitas en tu computadora</h2>
-  <p class="sub">No todas las piezas necesitan todo; consulta la tarjeta de cada una. Este es el conjunto completo para las cuatro herramientas en una computadora con Linux, Mac o Windows con WSL (el Linux que funciona dentro de Windows). Los comandos se ejecutan en la terminal, la ventana donde se escriben comandos. La guêÂ­a de cada herramienta explica la instalaciêÂ³n con mêÂ¡s detalle.</p>
+  <h2>Qué necesitas en tu computadora</h2>
+  <p class="sub">No todas las piezas necesitan todo; consulta la tarjeta de cada una. Este es el conjunto completo para las cuatro herramientas en una computadora con Linux, Mac o Windows con WSL (el Linux que funciona dentro de Windows). Los comandos se ejecutan en la terminal, la ventana donde se escriben comandos. La guía de cada herramienta explica la instalación con más detalle.</p>
   <div class="grid g2">
-    <div class="card"><h3>Python 3, Git y gh</h3><p>Python ejecuta radar-pautas, muse-canais y lead-comenta. Git descarga los proyectos. <code>gh</code> es el programa de GitHub para la terminal: publica la pêÂ¡gina de lead-comenta y activa la fuente "Tendencias de GitHub" del radar. Si Ubuntu no encuentra el paquete <code>gh</code>, sigue las instrucciones en <a href="https://cli.github.com" target="_blank" rel="noopener">cli.github.com</a>.</p><pre><span class="c"># Ubuntu o WSL</span>
+    <div class="card"><h3>Python 3, Git y gh</h3><p>Python ejecuta radar-pautas, muse-canais y lead-comenta. Git descarga los proyectos. <code>gh</code> es el programa de GitHub para la terminal: publica la página de lead-comenta y activa la fuente "Tendencias de GitHub" del radar. Si Ubuntu no encuentra el paquete <code>gh</code>, sigue las instrucciones en <a href="https://cli.github.com" target="_blank" rel="noopener">cli.github.com</a>.</p><pre><span class="c"># Ubuntu o WSL</span>
 <span class="k">sudo apt install</span> python3 git gh
 <span class="c"># Mac</span>
 <span class="k">brew install</span> python git gh</pre></div>
-    <div class="card"><h3>Node.js 18+, Chromium y Pillow (carrusel)</h3><p>Node y Chromium (un navegador que funciona sin ventana) dibujan las diapositivas; Pillow (una biblioteca de imêÂ¡genes para Python) ayuda a revisarlas. Node tambiêÂ©n instala Codex. En Ubuntu, el êÂºltimo comando instala las bibliotecas que usa Chromium; sin ellas falla el <code>setup.sh</code> del carrusel.</p><pre><span class="c"># Ubuntu o WSL</span>
+    <div class="card"><h3>Node.js 18+, Chromium y Pillow (carrusel)</h3><p>Node y Chromium (un navegador que funciona sin ventana) dibujan las diapositivas; Pillow (una biblioteca de imágenes para Python) ayuda a revisarlas. Node también instala Codex. En Ubuntu, el último comando instala las bibliotecas que usa Chromium; sin ellas falla el <code>setup.sh</code> del carrusel.</p><pre><span class="c"># Ubuntu o WSL</span>
 <span class="k">sudo snap install</span> node --classic
 <span class="k">sudo apt install</span> python3-pil
 <span class="k">npx playwright install</span> chromium
@@ -217,7 +216,7 @@
 <span class="k">brew install</span> node
 <span class="k">brew install</span> pillow
 <span class="k">brew install</span> --cask google-chrome   <span class="c"># en Mac, el carrusel usa Google Chrome</span></pre><p>En Ubuntu, <code>npx</code> puede preguntar "Ok to proceed?": responde <code>y</code>.</p></div>
-    <div class="card" style="grid-column:1/-1"><h3>Claude Code (y Codex, opcional)</h3><p>Claude Code es el asistente de Anthropic que trabaja en la terminal; aquêÂ­ escribe titulares, ideas, diapositivas y textos. InstêÂ¡lalo desde el sitio oficial, <a href="https://claude.com/claude-code" target="_blank" rel="noopener">claude.com/claude-code</a>. Necesitas un plan de pago de Claude (Pro o superior) e iniciar sesiêÂ³n una vez. Codex es el equivalente de OpenAI: solo crea la portada del carrusel, desde tu cuenta de ChatGPT. Ninguna de las herramientas usa una clave de API.</p><pre><span class="c"># abre y solicita iniciar sesiêÂ³n la primera vez</span>
+    <div class="card" style="grid-column:1/-1"><h3>Claude Code (y Codex, opcional)</h3><p>Claude Code es el asistente de Anthropic que trabaja en la terminal; aquí escribe titulares, ideas, diapositivas y textos. Instálalo desde el sitio oficial, <a href="https://claude.com/claude-code" target="_blank" rel="noopener">claude.com/claude-code</a>. Necesitas un plan de pago de Claude (Pro o superior) e iniciar sesión una vez. Codex es el equivalente de OpenAI: solo crea la portada del carrusel, desde tu cuenta de ChatGPT. Ninguna de las herramientas usa una clave de API.</p><pre><span class="c"># abre y solicita iniciar sesión la primera vez</span>
 <span class="k">claude</span>
 <span class="k">sudo npm install -g</span> @openai/codex   <span class="c"># opcional, solo para la portada (en Mac, sin sudo)</span>
 <span class="k">codex login</span></pre></div>
@@ -225,47 +224,47 @@
 </div></section>
 
 <section id="guia"><div class="wrap">
-  <span class="chip">GuêÂ­a de uso êÂ· paso a paso</span>
-  <h2>Un dêÂ­a de contenido, de principio a fin</h2>
-  <p class="sub">Los comandos de abajo son los primeros de cada guêÂ­a. La guêÂ­a de cada pieza explica las opciones y los ajustes.</p>
+  <span class="chip">Guía de uso · paso a paso</span>
+  <h2>Un día de contenido, de principio a fin</h2>
+  <p class="sub">Los comandos de abajo son los primeros de cada guía. La guía de cada pieza explica las opciones y los ajustes.</p>
 
   <div class="step"><div class="b">1</div><div>
-    <h3>Encuentra el tema del dêÂ­a</h3>
+    <h3>Encuentra el tema del día</h3>
     <p>El radar muestra los 6 temas sin guardar nada. Elige uno.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/radar-pautas</span> ~/projetos/radar-pautas
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/radar-pautas</span> ~/projetos/radar-pautas
 <span class="k">cd</span> ~/projetos/radar-pautas
 <span class="k">python3 radar.py --dry</span>       <span class="c"># 6 temas, sin guardar</span>
 <span class="k">python3 radar.py --angulos</span>   <span class="c"># guarda + titular, gancho y formato (Claude Code)</span></pre>
-    <p>Con <code>--angulos</code>, el resultado queda en <code>~/projetos/output/radar-pautas/&lt;fecha&gt;/radar.html</code>; abre ese archivo en el navegador. El formato sugerido puede ser un carrusel o formatos de video de ARCKHÉ; si no trabajas con ARCKHÉ, usa solo el titular y el gancho.</p>
+    <p>Con <code>--angulos</code>, el resultado queda en <code>~/projetos/output/radar-pautas/&lt;fecha&gt;/radar.html</code>; abre ese archivo en el navegador. El formato sugerido puede ser un carrusel o formatos de video de ARCKHÉ AI; si no trabajas con ARCKHÉ AI, usa solo el titular y el gancho.</p>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
-    <h3>Revisa quêÂ© ya funcionêÂ³ en tus canales de YouTube</h3>
-    <p>Descarga muse-canais y busca el ID de tu canal (empieza con <code>UC</code>), reemplazando la direcciêÂ³n por la de tu canal:</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/muse-canais</span> ~/projetos/muse-canais
+    <h3>Revisa qué ya funcionó en tus canales de YouTube</h3>
+    <p>Descarga muse-canais y busca el ID de tu canal (empieza con <code>UC</code>), reemplazando la dirección por la de tu canal:</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/muse-canais</span> ~/projetos/muse-canais
 <span class="k">cd</span> ~/projetos/muse-canais
 <span class="k">python3 -c</span> <span class="s">"import muse; print(muse.resolver_id('https://www.youtube.com/@micanal'))"</span></pre>
-    <p>El archivo <code>canais.json</code> viene con los canales de ARCKHÉ. êÂbrelo en el editor (<code>nano canais.json</code>), <strong>borra todo</strong> y deja solo tu canal con este formato (guarda con Ctrl+O, Enter y Ctrl+X):</p>
+    <p>El archivo <code>canais.json</code> viene con los canales de ARCKHÉ AI. Ábrelo en el editor (<code>nano canais.json</code>), <strong>borra todo</strong> y deja solo tu canal con este formato (guarda con Ctrl+O, Enter y Ctrl+X):</p>
 <pre>{"micanal": {"nome": "Mi canal", "url": "https://www.youtube.com/@micanal", "id": "UC..."}}</pre>
-    <p>DespuêÂ©s ejecuta muse-canais. El informe queda en <code>~/projetos/output/muse-canais/&lt;fecha&gt;/muse.md</code>.</p>
+    <p>Después ejecuta muse-canais. El informe queda en <code>~/projetos/output/muse-canais/&lt;fecha&gt;/muse.md</code>.</p>
 <pre><span class="k">python3 muse.py --ideias</span>     <span class="c"># informe + 8 ideas de video</span></pre>
-    <p>Si ningêÂºn video reciente supera el doble de lo habitual en el canal (o tiene menos de 50 visualizaciones), el informe no mostrarêÂ¡ ganadores ni ideas. Es normal: vuelve a ejecutarlo despuêÂ©s de publicar mêÂ¡s.</p>
+    <p>Si ningún video reciente supera el doble de lo habitual en el canal (o tiene menos de 50 visualizaciones), el informe no mostrará ganadores ni ideas. Es normal: vuelve a ejecutarlo después de publicar más.</p>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Crea el carrusel</h3>
-    <p>Instala la skill una vez (una skill es un paquete de instrucciones y scripts que enseêÂ±a a Claude Code a hacer una tarea). DespuêÂ©s, abre Claude Code y pêÂ­dele: <strong>"haz un carrusel sobre &lt;el tema elegido&gt;"</strong>. Te mostrarêÂ¡ las imêÂ¡genes listas para que las apruebes; têÂº publicas la publicaciêÂ³n manualmente. Antes de crear la primera, cambia la marca de ARCKHÉ por la tuya en <code>PERFIL.md</code>; tambiêÂ©n puedes pedirle a Claude Code: <strong>"completa el PERFIL.md conmigo"</strong>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/carrossel-ARCKHÉ</span> ~/projetos/carrossel-ARCKHÉ
-<span class="k">cd</span> ~/projetos/carrossel-ARCKHÉ
+    <p>Instala la skill una vez (una skill es un paquete de instrucciones y scripts que enseña a Claude Code a hacer una tarea). Después, abre Claude Code y pídele: <strong>"haz un carrusel sobre &lt;el tema elegido&gt;"</strong>. Te mostrará las imágenes listas para que las apruebes; tú publicas la publicación manualmente. Antes de crear la primera, cambia la marca de ARCKHÉ AI por la tuya en <code>PERFIL.md</code>; también puedes pedirle a Claude Code: <strong>"completa el PERFIL.md conmigo"</strong>.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/carrossel-inema</span> ~/projetos/carrossel-inema
+<span class="k">cd</span> ~/projetos/carrossel-inema
 <span class="k">bash setup.sh</span>                <span class="c"># debe terminar en SELFTEST PASS</span>
 <span class="k">mkdir -p</span> ~/.claude/skills
-<span class="k">ln -s</span> "$PWD" ~/.claude/skills/carrossel-ARCKHÉ   <span class="c"># conecta la skill con Claude Code</span></pre>
+<span class="k">ln -s</span> "$PWD" ~/.claude/skills/carrossel-inema   <span class="c"># conecta la skill con Claude Code</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Prepara el material para quienes comentan</h3>
-    <p>Antes de publicar "comenta PALABRA", la pêÂ¡gina del material debe estar en lêÂ­nea <strong>en tu cuenta</strong> de GitHub; de lo contrario, las respuestas incluirêÂ¡n un enlace que no es tuyo. Hazlo una sola vez: entra en GitHub, crea tu copia, activa GitHub Pages (el servicio gratuito de GitHub que publica pêÂ¡ginas) y guarda tu direcciêÂ³n. Reemplaza <code>TU-USUARIO</code> por tu nombre de usuario; puedes verlo con <code>gh api user</code>. La opciêÂ³n <code>--scopes workflow</code> del inicio de sesiêÂ³n da permiso para publicar la pêÂ¡gina automêÂ¡ticamente; la guêÂ­a de lead-comenta explica cada pregunta del inicio de sesiêÂ³n.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/lead-comenta</span> ~/projetos/lead-comenta
+    <p>Antes de publicar "comenta PALABRA", la página del material debe estar en línea <strong>en tu cuenta</strong> de GitHub; de lo contrario, las respuestas incluirán un enlace que no es tuyo. Hazlo una sola vez: entra en GitHub, crea tu copia, activa GitHub Pages (el servicio gratuito de GitHub que publica páginas) y guarda tu dirección. Reemplaza <code>TU-USUARIO</code> por tu nombre de usuario; puedes verlo con <code>gh api user</code>. La opción <code>--scopes workflow</code> del inicio de sesión da permiso para publicar la página automáticamente; la guía de lead-comenta explica cada pregunta del inicio de sesión.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/lead-comenta</span> ~/projetos/lead-comenta
 <span class="k">cd</span> ~/projetos/lead-comenta
 <span class="k">gh auth login</span> --scopes workflow
 <span class="k">git config</span> --global user.name <span class="s">"Tu Nombre"</span>
@@ -274,43 +273,43 @@
 <span class="k">gh repo create</span> lead-comenta --public --source . --remote meu
 <span class="k">git push</span> meu main
 <span class="k">gh api</span> -X POST repos/TU-USUARIO/lead-comenta/pages -f build_type=workflow</pre>
-    <p>Guarda tu direcciêÂ³n para que estêÂ© disponible en todas las terminales nuevas. En Ubuntu o WSL:</p>
+    <p>Guarda tu dirección para que esté disponible en todas las terminales nuevas. En Ubuntu o WSL:</p>
 <pre><span class="k">echo</span> <span class="s">'export LEAD_BASE_URL=https://TU-USUARIO.github.io/lead-comenta/paginas'</span> &gt;&gt; ~/.bashrc
 <span class="k">source</span> ~/.bashrc</pre>
     <p>En Mac:</p>
 <pre><span class="k">echo</span> <span class="s">'export LEAD_BASE_URL=https://TU-USUARIO.github.io/lead-comenta/paginas'</span> &gt;&gt; ~/.zshrc
 <span class="k">source</span> ~/.zshrc</pre>
-    <p>Tu copia viene con la palabra de ejemplo AGENTE, que apunta a la direcciêÂ³n de ARCKHÉ; usa siempre una palabra tuya. Para cada publicaciêÂ³n (cambia CONSEJOS, el tema y la fuente por los tuyos):</p>
-<pre><span class="k">python3 lead.py nova</span> CONSEJOS --tema <span class="s">"6 tareas tediosas que puede hacer un agente"</span> --fonte <span class="s">https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
+    <p>Tu copia viene con la palabra de ejemplo AGENTE, que apunta a la dirección de ARCKHÉ AI; usa siempre una palabra tuya. Para cada publicación (cambia CONSEJOS, el tema y la fuente por los tuyos):</p>
+<pre><span class="k">python3 lead.py nova</span> CONSEJOS --tema <span class="s">"6 tareas tediosas que puede hacer un agente"</span> --fonte <span class="s">https://inematds.github.io/empresa-de-ia/guia/es/</span>
 <span class="k">python3 lead.py resposta</span> CONSEJOS    <span class="c"># textos para comentario, mensaje directo y story</span>
-<span class="k">git add</span> -A &amp;&amp; <span class="k">git commit</span> -m <span class="s">"guêÂ­a CONSEJOS"</span> &amp;&amp; <span class="k">git push</span> meu main   <span class="c"># la pêÂ¡gina queda en lêÂ­nea</span></pre>
-    <p>La pêÂ¡gina puede tardar unos minutos en aparecer. Abre el enlace que muestra <code>lead.py resposta</code> antes de publicar la invitaciêÂ³n.</p>
+<span class="k">git add</span> -A &amp;&amp; <span class="k">git commit</span> -m <span class="s">"guía CONSEJOS"</span> &amp;&amp; <span class="k">git push</span> meu main   <span class="c"># la página queda en línea</span></pre>
+    <p>La página puede tardar unos minutos en aparecer. Abre el enlace que muestra <code>lead.py resposta</code> antes de publicar la invitación.</p>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Delega el resto de la rutina a un agente</h3>
-    <p>Informe, nuevo contacto, factura y nuevo cliente. El curso muestra cêÂ³mo preparar la ficha del agente y revisar su trabajo antes de enviarlo. El plan de 30 dêÂ­as que aparece en el banner corresponde a la êÂºltima clase del curso.</p>
+    <p>Informe, nuevo contacto, factura y nuevo cliente. El curso muestra cómo preparar la ficha del agente y revisar su trabajo antes de enviarlo. El plan de 30 días que aparece en el banner corresponde a la última clase del curso.</p>
 <pre><span class="c"># en el navegador</span>
-<span class="s">https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
+<span class="s">https://inematds.github.io/trabalho-chato-ao-agente-v72/es/</span></pre>
   </div></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
-  <span class="chip">Por dêÂ³nde empezar</span>
+  <span class="chip">Por dónde empezar</span>
   <h2>Empieza por una pieza, no por las cinco</h2>
-  <p class="sub">Quien intenta conectar todo el primer dêÂ­a termina donde empezêÂ³. Avanzar una pieza por semana funciona mejor.</p>
-  <div class="phase"><div class="tag">Semana 1</div><div class="d"><strong>Radar</strong><span>Ejecuta el radar por la maêÂ±ana durante una semana y solo elige el tema. No produzcas mêÂ¡s de lo que ya produces.</span></div></div>
+  <p class="sub">Quien intenta conectar todo el primer día termina donde empezó. Avanzar una pieza por semana funciona mejor.</p>
+  <div class="phase"><div class="tag">Semana 1</div><div class="d"><strong>Radar</strong><span>Ejecuta el radar por la mañana durante una semana y solo elige el tema. No produzcas más de lo que ya produces.</span></div></div>
   <div class="phase"><div class="tag">Semana 2</div><div class="d"><strong>Carrusel</strong><span>Convierte el tema elegido en un carrusel. Revisa el resultado antes de publicar.</span></div></div>
-  <div class="phase"><div class="tag">Semana 3</div><div class="d"><strong>Comenta y recibe</strong><span>En uno de los carruseles, usa "comenta PALABRA" con la pêÂ¡gina de lead-comenta ya en lêÂ­nea.</span></div></div>
-  <div class="phase"><div class="tag">Semana 4</div><div class="d"><strong>Muse + curso</strong><span>Si tienes un canal de YouTube, muse-canais te muestra quêÂ© repetir a partir de los videos que ya publicaste. El curso te ayuda a delegar la primera tarea repetitiva.</span></div></div>
+  <div class="phase"><div class="tag">Semana 3</div><div class="d"><strong>Comenta y recibe</strong><span>En uno de los carruseles, usa "comenta PALABRA" con la página de lead-comenta ya en línea.</span></div></div>
+  <div class="phase"><div class="tag">Semana 4</div><div class="d"><strong>Muse + curso</strong><span>Si tienes un canal de YouTube, muse-canais te muestra qué repetir a partir de los videos que ya publicaste. El curso te ayuda a delegar la primera tarea repetitiva.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Node.js</div><div class="pill">Claude Code</div><div class="pill">GitHub Pages</div>
-    <p style="margin-top:18px">conteudo-ao-cliente êÂ· 4 herramientas + 1 curso, gratuitos êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-conteudo-ao-cliente">linnoff88-dev/conteudo-ao-cliente</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">conteudo-ao-cliente · 4 herramientas + 1 curso, gratuitos ·
+      <a href="https://github.com/inematds/conteudo-ao-cliente">linnoff88-dev/conteudo-ao-cliente</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
@@ -318,10 +317,10 @@
   (function(){
     var KEY='conteudo-ao-cliente-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();

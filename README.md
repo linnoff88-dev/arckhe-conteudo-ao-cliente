@@ -20,7 +20,7 @@ Página completa (o que cada peça faz + passo a passo): **https://linnoff88-dev
 | 2 | 📈 muse-canais | Acha os vídeos recentes 2× acima do normal dos seus canais do YouTube e propõe 8 ideias | [guia](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/index.html) |
 | 3 | 🖼️ carrossel-arckhe | Skill do Claude Code: capa, slides, "comenta PALAVRA" e 3 stories no tamanho certo | [guia](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/index.html) |
 | 4 | 💬 lead-comenta | Página do material grátis de quem comenta + textos de resposta prontos | [guia](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/index.html) |
-| 5 | 🧹 Curso | Entregue o trabalho chato a um agente — 8 aulas, pelo chat ou pelo terminal | [curso](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/trabalho-chato-ao-agente-v72/) |
+| 5 | 🧹 Curso | Entregue o trabalho chato a um agente — 8 aulas, pelo chat ou pelo terminal | [curso](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/) |
 
 ## O processo, do início ao fim
 

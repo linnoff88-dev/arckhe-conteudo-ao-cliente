@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![From content to client](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
+[![From content to client](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/)](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/
 
 ## What it is
 
