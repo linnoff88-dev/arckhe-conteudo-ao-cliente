@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Del contenido al cliente](guia/assets/banner-es.jpg)](https://inematds.github.io/conteudo-ao-cliente/guia/es/)
+[![Del contenido al cliente](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/es/)
 
 ## Qué es
 
@@ -10,17 +10,17 @@ Esta página reúne cinco piezas que ya existen por separado en ARCKHÉ AI y mue
 
 ## 📖 Guía de uso
 
-Página completa (qué hace cada pieza + paso a paso): **https://inematds.github.io/conteudo-ao-cliente/guia/es/**
+Página completa (qué hace cada pieza + paso a paso): **https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/guia/es/**
 
 ## Las 5 piezas
 
 | # | Pieza | Qué hace | Guía |
 |---|---|---|---|
-| 1 | 📡 radar-pautas | Lee ~20 sitios de noticias sobre IA y devuelve los 6 temas más relevantes del día, con el enlace verificado | [guía](https://inematds.github.io/radar-pautas/guia/es/) |
-| 2 | 📈 muse-canais | Encuentra los videos recientes de tus canales de YouTube que superan 2× su rendimiento habitual y propone 8 ideas | [guía](https://inematds.github.io/muse-canais/guia/es/) |
-| 3 | 🖼️ carrossel-inema | Skill de Claude Code: portada, diapositivas, «comenta PALABRA» y 3 stories en el tamaño correcto | [guía](https://inematds.github.io/carrossel-inema/guia/es/) |
-| 4 | 💬 lead-comenta | Página del material gratuito para quienes comentan + textos de respuesta listos | [guía](https://inematds.github.io/lead-comenta/guia/es/) |
-| 5 | 🧹 Curso | Delega el trabajo pesado a un agente: 8 clases, por chat o por terminal | [curso](https://inematds.github.io/trabalho-chato-ao-agente-v72/es/) |
+| 1 | 📡 radar-pautas | Lee ~20 sitios de noticias sobre IA y devuelve los 6 temas más relevantes del día, con el enlace verificado | [guía](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/es/) |
+| 2 | 📈 muse-canais | Encuentra los videos recientes de tus canales de YouTube que superan 2× su rendimiento habitual y propone 8 ideas | [guía](https://linnoff88-dev.github.io/arckhe-muse-canais/guia/es/) |
+| 3 | 🖼️ carrossel-arckhé | Skill de Claude Code: portada, diapositivas, «comenta PALABRA» y 3 stories en el tamaño correcto | [guía](https://linnoff88-dev.github.io/arckhe-carrossel/guia/es/) |
+| 4 | 💬 lead-comenta | Página del material gratuito para quienes comentan + textos de respuesta listos | [guía](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/es/) |
+| 5 | 🧹 Curso | Delega el trabajo pesado a un agente: 8 clases, por chat o por terminal | [curso](https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/es/) |
 
 ## El proceso, de principio a fin
 
@@ -28,7 +28,7 @@ Página completa (qué hace cada pieza + paso a paso): **https://inematds.github
 |---|---|---|---|
 | 1 | Encontrar el tema del día | `python3 radar.py --dry` (en radar-pautas) | ⚙️ script |
 | 2 | Ver qué ya funcionó | `python3 muse.py --ideias` (en muse-canais) | ⚙️ script + 🤖 Claude Code |
-| 3 | Crear el carrusel | Pedirlo a Claude Code con la skill carrossel-inema activada | 🤖 Claude Code |
+| 3 | Crear el carrusel | Pedirlo a Claude Code con la skill carrossel-arckhé activada | 🤖 Claude Code |
 | 4 | Revisar las diapositivas | `python3 scripts/checa.py <pasta> <roteiro.json>` | ⚙️ script |
 | 5 | Preparar el material para quienes comentan | `python3 lead.py nova PALAVRA --tema "..." --fonte <url>` | 🤖 Claude Code |
 | 6 | Aprobar y publicar | Revisas todo y lo publicas | 🧠 tú |
