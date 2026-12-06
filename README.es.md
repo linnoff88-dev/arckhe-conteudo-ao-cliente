@@ -38,4 +38,4 @@ Este repositorio contiene solo la página. El código de cada herramienta está 
 
 ---
 
-[ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente)
+[ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-conteudo-ao-cliente/)
